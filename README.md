@@ -93,7 +93,7 @@ Navigate with the **arrow keys** and press **Enter** to select an option. Follow
 
 ---
 
-## More Mathematical Operations will be Comming Soon.....
+## ⏱️ More Mathematical Operations will be Comming Soon.....
 ## 🤝 Contributing
 
 Ideas, and bug reports are welcome! Feel free to open an [issue](../../issues) or submit a pull request.
