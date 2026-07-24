@@ -55,6 +55,12 @@ Just double-click `math_helper.exe`, or launch it from a terminal:
 ```bash
 ./math_helper.exe
 ```
+If you are using `.py` executable:
+=> You must install python from [python.org](https://www.python.org/) official website.
+=> You must install `questionary` a python module by running this command:
+```
+pip install questionary
+```
 
 ### Login
 
