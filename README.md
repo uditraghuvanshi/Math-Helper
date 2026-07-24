@@ -1,6 +1,7 @@
 # 🧮 Math Helper
 
 A friendly little command-line tool for quick, everyday math — multiplication tables, squares, cubes, and even/odd checks — wrapped in a clean, interactive menu.
+
 ---
 
 ## ✨ Features
@@ -55,9 +56,11 @@ Just double-click `math_helper.exe`, or launch it from a terminal:
 ```bash
 ./math_helper.exe
 ```
-If you are using `.py` executable:
-=> You must install python from [python.org](https://www.python.org/) official website.
-=> You must install `questionary` a python module by running this command:
+## If you are using `.py` executable:
+
+ - 1. You must install python from [python.org](https://www.python.org/) official website.
+ - 2. You must install `questionary` a python module by running this command:
+ 
 ```
 pip install questionary
 ```
